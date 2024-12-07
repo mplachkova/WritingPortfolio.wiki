@@ -3,7 +3,8 @@ Welcome to the WritingPortfolio wiki!
 
 # Table of Contents
 
-1. [My First Test Topic](#Heading-1)
+1. [My First Test Topic](#heading-1)
+2. [My Second Topic](#heading-2)
 
 
 # Heading 1
