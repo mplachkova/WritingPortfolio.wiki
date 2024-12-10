@@ -8,7 +8,7 @@ This document doesn't have Authorization section nor it's planned to have one in
 
 **POST** `https://api.sounddate.com/profile/sound`
 
-### POST Headers
+## POST Headers
 
 | Header name | Description | Required | Value |
 |-----------|-------------|----------|-------|
@@ -16,12 +16,12 @@ This document doesn't have Authorization section nor it's planned to have one in
 | **Content-Type** | Sound file format | No | audio/mpeg, audio/x-wav. Default is audio/mpeg. |
 | **Accept** | Response format | No | application/json, application/xml. Default is application/json. |
 
-### POST body
+## POST body
 
 The POST body is the sound file.<br>
 The sound file must be 5 minutes or shorter.
 
-#### POST Sample request
+## POST Sample request
 
 POST `https://api.sounddate.com/profile/sound`
 
@@ -31,14 +31,14 @@ Accept: application/json<br>
 
 { myNewSoundFile.mpeg }
 
-#### POST Response elements
+## POST Response elements
 
 | Element | Description | Type |
 |-----------|-------------|----------|
 | **id** | The **Id** of the new sound file. | integer |
 | **length** | The **length** of the sound file in seconds | float |
 
-##### POST Sample response
+## POST Sample response
 
 ````json
 {
@@ -52,14 +52,14 @@ Accept: application/json<br>
 **GET** `https://api.sounddate.com/user/{user id}/profile/sound`<br>
 where {user id} is the **Id** of the user whose profile contains the sound file/s.
 
-### GET Headers
+## GET Headers
 
 | Header name | Description | Required | Value |
 |-----------|-------------|----------|-------|
 | **Bearer** | Access token | Yes | See *Authorization section* |
 | **Accept** | Response format | No | application/json, application/xml. Default is application/json. |
 
-### GET Query parameters
+## GET Query parameters
 
 | Parameter | Description | Type | Required | Notes |
 |-----------|-------------|----------|-------|------|
@@ -72,14 +72,14 @@ where {user id} is the **Id** of the user whose profile contains the sound file/
 * **shortest** sorts shortest to longest
 * **longest** sorts longest to shortest
 
-#### GET Sample request
+## GET Sample request
 
 GET `https://api.sounddate.com/user/12345/profile/sound?sortOrder=earliest`
 
 Bearer: {**Access token**}<br>
 Accept: application/json<br>
 
-#### GET response elements
+## GET response elements
 
 <table>
   <th colspan="2">
@@ -116,7 +116,7 @@ Accept: application/json<br>
   </tr>
 </table>
 
-#### GET Sample response
+## GET Sample response
 
 ````json
 {
@@ -135,7 +135,7 @@ Accept: application/json<br>
 }
 ````
 
-### Status Codes and Errors
+## Status Codes and Errors
 
 | Code | Description | Notes |
 |-----------|-------------|----------|
