@@ -1,0 +1,2 @@
+* [Basic Crafting Guide for Path of Exile online game - PDF File](https://github.com/mplachkova/WritingPortfolio/blob/main/basic_PoE_crafting_guide_All.pdf) practice from the **How to Write Using DITA XML** Udemy course.
+* [Basic Crafting Guide for Path of Exile online game - XML Files](https://github.com/mplachkova/WritingPortfolio/tree/main/BasicPoECraftGudeData)
