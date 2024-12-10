@@ -4,7 +4,7 @@ This document is my solution for the final exercise from the **Learn API Technic
 
 This document doesn't have Authorization section nor it's planned to have one in the future. The note in the Value filed is just added as it would be described in a real document.
 
-## Uploading a Sound File to the current User’s Profile
+# Uploading a Sound File to the current User’s Profile
 
 **POST** `https://api.sounddate.com/profile/sound`
 
@@ -47,7 +47,7 @@ Accept: application/json<br>
 }
 ````
 
-## Retrieving Sound File list for a User
+# Retrieving Sound File list for a User
 
 **GET** `https://api.sounddate.com/user/{user id}/profile/sound`<br>
 where {user id} is the **Id** of the user whose profile contains the sound file/s.
