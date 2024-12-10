@@ -51,7 +51,10 @@ If you successfully install an application, it appears on the left-hand side of 
 
 **Example:** To install *Notepad++* navigate to **Get More Apps...**; select **By Title**; scroll down and find the application; select it and install it.
 
-## How to Remove an App
+# How to Remove an App
+
+
+![Remove an App Diagram](https://github.com/mplachkova/WritingPortfolio/blob/WikiPortfolioExercise/Images/DeleteAnAppInfographic.png)
 
 Steps to remove an installed application from the PortableApps platform.
 
@@ -65,5 +68,3 @@ Steps to remove an installed application from the PortableApps platform.
 If application is successfully removed, it will disappear from the list of applications.
 
 **Example:** To uninstall *Notepad++* hover over the application name; right-click on the application name; select Uninstall from the context menu.
-
-![Remove an App Diagram](Images/DeleteAnAppInfographic.png)
