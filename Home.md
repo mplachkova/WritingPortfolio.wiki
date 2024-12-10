@@ -5,4 +5,4 @@ Documents here are created on the base of my experience with the applications as
 
 * [User Guide for PortableApps](UserGuide.md) (official site: <https://portableapps.com>)
 * [Basic Crafting Guide for Path of Exile online game - PDF File](basic_PoE_crafting_guide_All.pdf) practice from the **How to Write Using DITA XML** Udemy course.
-* [Basic Crafting Guide for Path of Exile online game - XML Files](BasicPoECraftGudeData)
+* [Basic Crafting Guide for Path of Exile online game - XML Files](https://github.com/mplachkova/WritingPortfolio/tree/main/BasicPoECraftGudeData)
