@@ -9,7 +9,7 @@ PortableApps is a an open-source, free application that provides the opportunity
 
 # License
 
-PortableApps is distributed as Free/Open Source (GPL, some MIT, some CC images, trademarks, and trade dress not included).
+PortableApps is distributed as Free/Open Source (GPL, some MIT, some CC images, trademarks and trade dress not included).
 
 >**Note**:<br>*Some of the published applications may have different license agreements or restrictions specified on each application's page.*
 
