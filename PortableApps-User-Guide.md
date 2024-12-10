@@ -53,7 +53,6 @@ If you successfully install an application, it appears on the left-hand side of 
 
 # How to Remove an App
 
-
 ![Remove an App Diagram](https://github.com/mplachkova/WritingPortfolio/blob/WikiPortfolioExercise/Images/DeleteAnAppInfographic.png)
 
 Steps to remove an installed application from the PortableApps platform.
@@ -68,3 +67,7 @@ Steps to remove an installed application from the PortableApps platform.
 If application is successfully removed, it will disappear from the list of applications.
 
 **Example:** To uninstall *Notepad++* hover over the application name; right-click on the application name; select Uninstall from the context menu.
+
+# How to Add an App to Favorites
+
+![Add an App to Favorites](https://github.com/mplachkova/WritingPortfolio/blob/WikiPortfolioExercise/Images/MakeFavAppInfographic.png)
