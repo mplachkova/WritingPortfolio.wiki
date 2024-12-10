@@ -1,2 +1,1 @@
-***
 MPlachkova Writing Examples
