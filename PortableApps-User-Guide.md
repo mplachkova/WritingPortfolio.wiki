@@ -38,6 +38,8 @@ Hovering over an added application name and right-click opens the context menu w
 
 # How to Add an App
 
+![How to Add an App](https://github.com/mplachkova/WritingPortfolio/blob/WikiPortfolioExercise/Images/AddAnAppInfographic_v2.png)
+
 Steps to add an application to Portable Apps Platform.
 
 1. Open the Platform and click on the **Apps** menu.
