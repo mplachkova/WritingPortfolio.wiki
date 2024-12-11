@@ -84,3 +84,5 @@ Steps to make an application favorite.
 4. Right-click, and select Favorite from the context menu.
 
 **Example:** Hover over the name of an application you frequently use, right-click, and select Favorite from the context menu.
+
+Test
