@@ -1,4 +1,4 @@
-## Summary
+## About
 
 A User Guide that was created to practice the theory from the **How to Write Using DITA XML** Udemy course. The guide is written using Oxygen XML Author, and its content is exported as a **.pdf** file.
 
