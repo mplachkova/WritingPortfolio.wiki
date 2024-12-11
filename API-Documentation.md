@@ -2,7 +2,7 @@
 
 This document is my solution for the final exercise from the **Learn API Technical Writing 2: REST for Writers** course. It includes documenting POST and GET requests for a fictitious dating service platform.
 
-This document doesn't have Authorization section nor it's planned to have one in the future. The note in the Value filed is just added as it would be described in a real document.
+This document doesn't have an Authorization section nor it's planned to have one in the future. The note in the Value field is just added as it would be described in a real document.
 
 # Uploading a Sound File to the current User’s Profile
 
