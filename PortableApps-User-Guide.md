@@ -1,11 +1,11 @@
 # About this document
 
-* Mock guide for training purpose.
-* Assumed audience of users who are familiar with various type of software, and can download and install an application without getting help.
+* Guide created for training purposes.
+* Assumed audience of users who are familiar with various types of software, and can download and install an application without getting help.
 
 # The application
 
-PortableApps is an open-source, free application that provides the opportunity to use various tools without the need of installing them on your PC or laptop. All you need is a flash drive, and you can take your most favorite apps in your pocket everywhere you go.
+PortableApps is an open-source, free application that provides the opportunity to use various tools without the need to install them on your PC or laptop. All you need is a flash drive, and you can take your favorite apps in your pocket everywhere you go.
 
 # License
 According to the official website, "Free/Open Source (GPL, some MIT, some CC images, trademarks and trade dress not included)".
@@ -16,7 +16,7 @@ According to the official website, "Free/Open Source (GPL, some MIT, some CC ima
 
 When run for the first time, PortableApps will show a window with available apps, grouped by category. You may browse and install a desired app immediately, or click Cancel to close the window. It will be shown again when the platform is restarted.
 
-## Menus overview
+## Menus Overview
 
 The interface is divided into two sections. On the left is a list of the installed portable applications; on the right are the menus of the platform application.
 
@@ -26,8 +26,8 @@ Platform menus are virtually grouped in sections according to their function.
 
 | Menu | Description |
 | -------------- | -------------- |
-| Upper section | Shortcuts to folders of your PC. Clicking on each will lead you to the folder with corresponding name. |
-| Middle section | Here is where you can backup your platform, add more apps to it, or customize it. Clicking on each menu folder opens a dropdown menu with different options.|
+| Upper section | Shortcuts to folders of your PC. Clicking on each will lead you to the folder with the corresponding name. |
+| Middle section | Here is where you can back up your platform, add more apps to it, or customize it. Clicking on each menu folder opens a dropdown menu with different options.|
 | Lower section | Help and Search. |
 
 ![Menus image](https://github.com/mplachkova/WritingPortfolio/blob/main/Images/PortableAppMenus.png)
@@ -40,7 +40,7 @@ Hovering over an added application name and right-click opens the context menu w
 
 ![How to Add an App](https://github.com/mplachkova/WritingPortfolio/blob/WikiPortfolioExercise/Images/AddAnAppInfographic_v2.png)
 
-Steps to add an application to Portable Apps Platform.
+Steps to add an application to PortableApps Platform.
 
 1. Open the Platform and click on the **Apps** menu.
 2. Select **Get More Apps...** option.
@@ -64,7 +64,7 @@ Steps to remove an installed application from the PortableApps platform.
 5. A warning window will appear, asking for confirmation.
 6. Confirm the choice of uninstalling the application.
 
-If application is successfully removed, it will disappear from the list of applications.
+If an application is successfully removed, it will disappear from the list of applications.
 
 **Example:** To uninstall *Notepad++* hover over the application name; right-click on the application name; select Uninstall from the context menu.
 
@@ -72,7 +72,7 @@ If application is successfully removed, it will disappear from the list of appli
 
 ![Add an App to Favorites](https://github.com/mplachkova/WritingPortfolio/blob/WikiPortfolioExercise/Images/MakeFavAppInfographic.png)
 
-The favorite applications are listed on top of the application list in the Platform interface; they are visually separated from the other apps with a horizontal line, and are easier to find.
+The favorite applications are listed on top of the application list in the Platform interface; they are visually separated from the other apps with a horizontal line and are easier to find.
 
 Only installed applications can be added to Favorites.
 
@@ -83,4 +83,4 @@ Steps to make an application favorite.
 3. Hover over the application name.
 4. Right-click, and select Favorite from the context menu.
 
-**Example:** Hover over the name of an application you frequently use; right-click, and select Favorite from the context menu.
+**Example:** Hover over the name of an application you frequently use, right-click, and select Favorite from the context menu.
