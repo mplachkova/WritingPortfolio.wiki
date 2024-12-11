@@ -3,3 +3,4 @@ This is a collection of technical document samples to demonstrate my writing ski
 
 If you are interested in some of the products mentioned here, please visit their official websites:
 * [PortableApps](https://portableapps.com)
+* [Path of Exile](https://www.pathofexile.com/)
