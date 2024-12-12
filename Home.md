@@ -1,4 +1,4 @@
-# About this Wiki
+# The Wiki
 This is a collection of technical document samples. Documents here are created on the base of my experience with the applications as a user, and for training purposes only. They are not in any way related to the official applications' documentation, and I don't have any relation with the teams or organizations that created these applications.
 
 If you are interested in some of the products mentioned here, please visit their official websites:
