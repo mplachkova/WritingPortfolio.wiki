@@ -1,4 +1,4 @@
-# About this document
+# About
 
 * Guide created for training purposes.
 * Assumed audience of users who are familiar with various types of software, and can download and install an application without getting help.
